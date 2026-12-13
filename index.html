@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="web_standard" name="shell-type" />
+    <title>Osaka Group | Osaka Alloys &amp; Steels Pvt. Ltd.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <style>
+        @layer base {
+
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+            }
+
+            body {
+                overscroll-behavior: none;
+            }
+
+            main> :first-child {
+                margin-top: 0 !important;
+            }
+
+            main> :last-child {
+                margin-bottom: 0 !important;
+            }
+        }
+
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script
+        id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-highest": "#31353b", "on-background": "#e0e2ea", "on-tertiary-container": "#00422c", "inverse-on-surface": "#2d3136", "surface": "#101419", "on-tertiary-fixed-variant": "#005137", "border-subtle": "rgba(255, 255, 255, 0.08)", "surface-card-hover": "#131C26", "surface-tint": "#4edea3", "background": "#101419", "on-secondary-fixed-variant": "#005137", "alloy-steel": "#475569", "primary-fixed-dim": "#4edea3", "on-primary": "#003824", "tertiary-fixed": "#68fcbf", "error-container": "#93000a", "surface-dim": "#101419", "secondary-fixed-dim": "#68dba9", "primary-fixed": "#6ffbbe", "on-primary-container": "#00422b", "surface-container-lowest": "#0a0e14", "surface-variant": "#31353b", "text-secondary": "#94A3B8", "text-primary": "#F1F5F9", "text-muted": "#64748B", "surface-canvas": "#06090D", "surface-container": "#1c2025", "on-secondary": "#003825", "secondary-container": "#25a475", "tertiary-fixed-dim": "#45dfa4", "surface-card": "#0D131A", "secondary-fixed": "#85f8c4", "outline-variant": "#3c4a42", "on-primary-fixed": "#002113", "tertiary": "#45dfa4", "on-error": "#690005", "error": "#ffb4ab", "primary-container": "#10b981", "on-surface-variant": "#bbcabf", "on-primary-fixed-variant": "#005236", "inverse-surface": "#e0e2ea", "on-tertiary": "#003825", "primary": "#4edea3", "surface-container-low": "#181c21", "surface-container-high": "#262a30", "border-active": "rgba(16, 185, 129, 0.35)", "inverse-primary": "#006c49", "surface-bright": "#36393f", "secondary": "#68dba9", "on-secondary-fixed": "#002114", "on-tertiary-fixed": "#002114", "compliance-gold": "#F59E0B", "on-surface": "#e0e2ea", "tertiary-container": "#00b982", "on-secondary-container": "#00311f", "outline": "#86948a", "on-error-container": "#ffdad6" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin-mobile": "1.25rem", "margin": "3rem", "space-2xl": "4rem", "space-xl": "2.5rem", "gutter-mobile": "1rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-3xl": "6rem", "gutter": "1.5rem" }, "fontFamily": { "body-sm": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "display-hero-mobile": ["Plus Jakarta Sans"], "label-technical": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, "fontSize": { "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-technical": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }] } } } };</script>
+</head>
+
+<body class="bg-surface font-body-md text-body-md text-on-surface antialiased">
+    <header
+        class="fixed top-0 left-0 right-0 z-50 bg-surface-canvas/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]">
+        <div
+            class="h-20 max-w-7xl mx-auto px-margin-mobile lg:px-margin flex items-center justify-between gap-space-md">
+            <div class="flex items-center gap-space-md shrink-0"><img alt="Osaka Group Brand Logo"
+                    class="h-8 w-auto object-contain"
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrDtOOK9T6zMppGMZOOTLSjeU9oc6UvT2mEw5purD3_3DB3tKIl_3f6jmHjzvXbFaZhbij1-n_aE_pz1zA2R4mNy3Ct-Lc0iRaGdV_0-fT8gXob8yeY9syB51u_BdHeo0yHQvH9ZP_4aEjLzUgzEJe_tx4g6NbKy1HniXjYXXstBD87CxtmI49YnFtw_F16x3s6_tXIomELbUTXCxcLEZnFyQ-_GabvhpSUWikgV6XA" />
+                <div class="flex flex-col"><span
+                        class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">OSAKA
+                        GROUP</span><span
+                        class="font-label-technical text-label-technical text-primary uppercase tracking-wider">Alloys
+                        &amp; Steels Pvt. Ltd.</span></div>
+            </div>
+            <nav class="hidden xl:flex items-center gap-space-md"
+                data-active-classes="bg-surface-container-high text-primary font-bold rounded-lg px-space-sm py-space-xs">
+                <a aria-current="page"
+                    class="transition-colors bg-surface-container-high text-primary font-bold rounded-lg px-space-sm py-space-xs"
+                    data-path="home" href="#">Home</a><a
+                    class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm"
+                    data-path="about-us" href="#">About Us</a><a
+                    class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm"
+                    data-path="products" href="#">Products</a><a
+                    class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm"
+                    data-path="lead-battery-recycling" href="#">Lead Battery</a><a
+                    class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm"
+                    data-path="e-waste-recycling" href="#">E-Waste</a><a
+                    class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm"
+                    data-path="lithium-battery-recycling" href="#">Lithium Battery</a><a
+                    class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm"
+                    data-path="contact" href="#">Contact</a></nav>
+            <div class="flex items-center gap-space-sm shrink-0"><a
+                    class="hidden md:flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high hover:text-primary transition-colors"
+                    href="tel:+918082345006"><span
+                        class="material-symbols-outlined text-primary text-[18px]">call</span><span
+                        class="font-label-md text-label-md font-semibold tracking-wide">+91 8082345006</span></a><a
+                    class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary-container font-bold hover:bg-primary transition-all shadow-[0_0_20px_-4px_rgba(16,185,129,0.3)]"
+                    data-path="contact" href="#"><span class="font-label-md text-label-md">Partner with Us</span></a>
+                <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span
+                        class="material-symbols-outlined text-on-primary text-[18px]">person</span></div>
+            </div>
+        </div>
+    </header>
+    <main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]">
+        
+        <div class="flex flex-col w-full">
+            <div data-water-scroll data-direction="down">
+            <!-- HERO SECTION -->
+            <section class="relative w-full overflow-hidden bg-surface-canvas py-space-2xl lg:py-space-3xl">
+                <!-- Atmospheric Ambient Glows -->
+                <div
+                    class="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 w-[700px] h-[400px] bg-primary-container/10 blur-[130px] rounded-full">
+                </div>
+                <div
+                    class="pointer-events-none absolute top-1/3 -right-20 w-[450px] h-[450px] bg-secondary-container/5 blur-[120px] rounded-full">
+                </div>
+                <div
+                    class="max-w-7xl mx-auto px-margin-mobile lg:px-margin relative z-10 flex flex-col items-center text-center">
+                    <!-- Tagline Badge -->
+                    <div
+                        class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-high/80 backdrop-blur-md mb-space-lg shadow-sm">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                        </span>
+                        <span
+                            class="font-label-technical text-label-technical text-primary uppercase tracking-wider">J&amp;K
+                            Trusted Partner • Authorized by Pollution Control Committee (PCC)</span>
+                    </div>
+                    <!-- Main Headline -->
+                    <h1
+                        class="font-display-hero text-headline-xl lg:text-display-hero text-text-primary font-extrabold max-w-5xl tracking-tight mb-space-md">
+                        Turning Waste into <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-primary-fixed">Valuable
+                            Resources</span> — Lead-Acid &amp; Lithium Recycling
+                    </h1>
+                    <!-- Subtitle -->
+                    <p class="font-body-lg text-body-lg text-text-secondary max-w-3xl mb-space-xl">
+                        Osaka Alloys &amp; Steels Pvt. Ltd. serves as an institutional compliance shield for Indian
+                        enterprises, closing the metallurgical loop with verified zero-waste-to-landfill engineering.
+                    </p>
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center gap-space-md w-full sm:w-auto mb-space-2xl">
+                        <a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-space-xl py-space-sm rounded-lg bg-primary-container text-on-primary-container font-bold hover:bg-primary transition-all shadow-lg hover:shadow-primary/20"
+                            href="#contact-portal">
+                            <span class="font-label-lg text-label-lg">Contact Us</span>
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                        </a>
+                        <a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-text-primary transition-colors shadow-sm"
+                            href="tel:8082345006">
+                            <span class="material-symbols-outlined text-primary text-[20px]">call</span>
+                            <span class="font-label-lg text-label-lg tracking-wide">+91 8082345006</span>
+                        </a>
+                    </div>
+                    <!-- Metrics Bar Strip -->
+                    <div
+                        class="w-full grid grid-cols-2 lg:grid-cols-4 gap-space-sm p-space-sm rounded-xl bg-surface-container/60 backdrop-blur-md shadow-md">
+                        <div class="flex items-center gap-space-md p-space-md bg-surface-card rounded-lg text-left">
+                            <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-primary text-[22px]">verified</span>
+                            </div>
+                            <div>
+                                <div class="font-headline-sm text-headline-sm text-text-primary font-bold">100%</div>
+                                <div class="font-label-technical text-label-technical text-text-secondary uppercase">PCC
+                                    &amp; EPR Compliant</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-space-md p-space-md bg-surface-card rounded-lg text-left">
+                            <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-primary text-[22px]">eco</span>
+                            </div>
+                            <div>
+                                <div class="font-headline-sm text-headline-sm text-text-primary font-bold">Zero Waste
+                                </div>
+                                <div class="font-label-technical text-label-technical text-text-secondary uppercase">To
+                                    Landfill Policy</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-space-md p-space-md bg-surface-card rounded-lg text-left">
+                            <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-primary text-[22px]">factory</span>
+                            </div>
+                            <div>
+                                <div class="font-headline-sm text-headline-sm text-text-primary font-bold">3 Facilities
+                                </div>
+                                <div class="font-label-technical text-label-technical text-text-secondary uppercase">
+                                    Specialized Units</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-space-md p-space-md bg-surface-card rounded-lg text-left">
+                            <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-primary text-[22px]">local_shipping</span>
+                            </div>
+                            <div>
+                                <div class="font-headline-sm text-headline-sm text-text-primary font-bold">Nationwide
+                                </div>
+                                <div class="font-label-technical text-label-technical text-text-secondary uppercase">
+                                    Industrial Logistics</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- SECTION: CORE SERVICES / RECYCLING VERTICALS -->
+            <section class="w-full bg-surface py-space-2xl lg:py-space-3xl">
+                <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-2xl gap-space-md">
+                        <div>
+                            <span
+                                class="font-label-technical text-label-technical text-primary uppercase tracking-widest block mb-space-xs">Industrial
+                                Capabilities</span>
+                            <h2 class="font-headline-xl text-headline-xl text-text-primary font-bold">Our Recycling
+                                Verticals &amp; Services</h2>
+                        </div>
+                        <p class="font-body-md text-body-md text-text-secondary max-w-md">
+                            Sustainable recycling solutions engineered for compliance, extreme fire safety, and
+                            guaranteed environmental responsibility.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+                        <!-- Service Card 1: Lead Battery -->
+                        <div
+                            class="group bg-surface-card hover:bg-surface-card-hover rounded-xl overflow-hidden shadow-lg transition-all duration-300 flex flex-col justify-between">
+                            <div class="relative h-48 w-full overflow-hidden bg-surface-container-high">
+                                <div class="bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500"
+                                    data-alt="High tech industrial smelting furnace with automated conveyer carrying heavy lead-acid battery casings under cinematic emerald lighting in modern manufacturing facility"
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCMzXIXgvd9f3z4gr5_oYoFO9nU2oYLXdMryyOzxtxxvAyN4a8pUOkYeBKdpgxDNFCPUb6ufb11mfC8zN3nEm_ZfTIrVw1bBqnsVeZmbvq7U8G4ogCGibvRQDlFHBad6p8AkHPVD9gFZ7QPzPznZ193LXboLBS5pKR_y4YidCNe-_7Ct9R8mhBzxdc4Z-l4G029ADov4PYGrilPrrUjP4WQkDttM3cS0o0m1RYl2Zc')">
+                                </div>
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-surface-card via-transparent to-transparent">
+                                </div>
+                                <span
+                                    class="absolute top-space-md left-space-md px-space-sm py-space-xs rounded bg-surface-canvas/80 backdrop-blur-md text-primary font-label-technical text-label-technical uppercase">Smelting
+                                    &amp; Refining</span>
+                            </div>
+                            <div class="p-space-lg flex flex-col flex-1 justify-between">
+                                <div>
+                                    <div class="flex items-center gap-space-xs mb-space-sm">
+                                        <span
+                                            class="material-symbols-outlined text-primary text-[24px]">battery_charging_full</span>
+                                        <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Lead
+                                            Battery Recycling</h3>
+                                    </div>
+                                    <p class="font-body-md text-body-md text-text-secondary mb-space-lg">
+                                        Authorized purchasing and safe pyrometallurgical smelting of Lead-Acid batteries
+                                        with 100% issuance of recycling certificates and Form-4 legal compliance.
+                                    </p>
+                                </div>
+                                <a class="inline-flex items-center gap-space-xs text-primary font-label-lg text-label-lg group-hover:gap-space-sm transition-all"
+                                    href="#contact-portal">
+                                    <span>Read More</span>
+                                    <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Service Card 2: Lithium Battery -->
+                        <div
+                            class="group bg-surface-card hover:bg-surface-card-hover rounded-xl overflow-hidden shadow-lg transition-all duration-300 flex flex-col justify-between">
+                            <div class="relative h-48 w-full overflow-hidden bg-surface-container-high">
+                                <div class="bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500"
+                                    data-alt="Futuristic lithium-ion battery cells arranged precision laboratory setting with robotic sorting arms, neon teal lighting, technical cleanroom atmosphere"
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD6isHMJnaFlopas1MqFUpBycbU6Ekm9RXLuE0xnvdOvzDR2ETwgYrACG66c0l-EHK31o69sOQz8RUAKGhMMINFzsDJzzOX2p2Rr9QsMvg6ihHDD0uVnnwPgdkjo5qOmsA2btVSvOeBTjXzJs0xF-GWs60gCGCgIlmWJ5nV-rdirtsSN3f-ksnbToZX2ssQo-vwojX1jrb6YT3WOd85CqVmHJ2pX5kfYuWs05wwJqc')">
+                                </div>
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-surface-card via-transparent to-transparent">
+                                </div>
+                                <span
+                                    class="absolute top-space-md left-space-md px-space-sm py-space-xs rounded bg-surface-canvas/80 backdrop-blur-md text-secondary font-label-technical text-label-technical uppercase">Li-ion
+                                    Recovery</span>
+                            </div>
+                            <div class="p-space-lg flex flex-col flex-1 justify-between">
+                                <div>
+                                    <div class="flex items-center gap-space-xs mb-space-sm">
+                                        <span
+                                            class="material-symbols-outlined text-secondary text-[24px]">electric_bolt</span>
+                                        <h3 class="font-headline-md text-headline-md text-text-primary font-bold">
+                                            Lithium Recycling</h3>
+                                    </div>
+                                    <p class="font-body-md text-body-md text-text-secondary mb-space-lg">
+                                        Specialized handling, fire-suppressed storage, and safe logistics for
+                                        Lithium-Ion batteries, completely mitigating thermal runaway risks while
+                                        maximizing rare mineral yield.
+                                    </p>
+                                </div>
+                                <a class="inline-flex items-center gap-space-xs text-secondary font-label-lg text-label-lg group-hover:gap-space-sm transition-all"
+                                    href="#contact-portal">
+                                    <span>Read More</span>
+                                    <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Service Card 3: E-Waste -->
+                        <div
+                            class="group bg-surface-card hover:bg-surface-card-hover rounded-xl overflow-hidden shadow-lg transition-all duration-300 flex flex-col justify-between">
+                            <div class="relative h-48 w-full overflow-hidden bg-surface-container-high">
+                                <div class="bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500"
+                                    data-alt="Close up of electronic circuit boards being dismantled in sterile industrial e-waste sorting facility with green laser optical sensors and high contrast lighting"
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAcvTL4LuqB7rXa6Sp-GbCkVzPvDSuPTJymTqV-hlpCSVeNE1HeRFbqj5kiqG8ZYjHOgJhsg0laJJEjY_Ei4817s8GdV2EZLF6_7OyfoUNbWZBReTKqiAHwt59D4JrSIp-L9Eed9zRw-ls0n_i4MjWSkT2gmpTnUpPuBn-d4WH0eQ1zsPD_bfAu_7Tfek_ISPzvfPtEvzylyrGlp4yqmitwWZq1XZQjYNXvYmKSiXU')">
+                                </div>
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-surface-card via-transparent to-transparent">
+                                </div>
+                                <span
+                                    class="absolute top-space-md left-space-md px-space-sm py-space-xs rounded bg-surface-canvas/80 backdrop-blur-md text-primary font-label-technical text-label-technical uppercase">Data
+                                    &amp; Metal Secure</span>
+                            </div>
+                            <div class="p-space-lg flex flex-col flex-1 justify-between">
+                                <div>
+                                    <div class="flex items-center gap-space-xs mb-space-sm">
+                                        <span class="material-symbols-outlined text-primary text-[24px]">memory</span>
+                                        <h3 class="font-headline-md text-headline-md text-text-primary font-bold">
+                                            E-Waste Recycling</h3>
+                                    </div>
+                                    <p class="font-body-md text-body-md text-text-secondary mb-space-lg">
+                                        Comprehensive certified collection, military-grade data destruction, and
+                                        non-ferrous material recovery solutions designed for corporate and large-scale
+                                        industrial electronics.
+                                    </p>
+                                </div>
+                                <a class="inline-flex items-center gap-space-xs text-primary font-label-lg text-label-lg group-hover:gap-space-sm transition-all"
+                                    href="#contact-portal">
+                                    <span>Read More</span>
+                                    <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- SECTION: LEADERSHIP & PHILOSOPHY -->
+            <section class="w-full bg-surface-canvas py-space-2xl lg:py-space-3xl">
+                <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+                    <div
+                        class="bg-surface-card rounded-2xl p-space-lg lg:p-space-2xl shadow-xl overflow-hidden relative">
+                        <div
+                            class="pointer-events-none absolute -right-20 -bottom-20 w-96 h-96 bg-primary/5 rounded-full blur-[100px]">
+                        </div>
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
+                            <!-- Executive Photo -->
+                            <div class="lg:col-span-4 flex flex-col items-center sm:items-start">
+                                <div
+                                    class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container shadow-md">
+                                    <div class="bg-cover bg-center w-full h-full"
+                                        data-alt="Professional corporate portrait of Managing Director Mr Parul Arora in a well-lit modern industrial boardroom wearing pristine white executive shirt looking confident and approachable"
+                                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAApZh2Dtfu5e2sptwX2eXoCNdPrBYcsg-Ceb1MTegsig9aVXbK6289IhPylfc6ZcoGfRYFWvkMjmLVOT2BS7uc7Pf0sDpSjyrD5PND0iuPUov3IixjW_fFypA_r1tO2-E2cHHLrPVSLSVdlEJ-LMUziKegikyzPQjqG7aPGUGerP2dfiyyjtleYvC5mUo0Wwc_VgdZnPo3kBtJwE0LbKnQZtvzkzPSAvo0LphOdFg')">
+                                    </div>
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-surface-canvas/90 via-transparent to-transparent">
+                                    </div>
+                                    <div class="absolute bottom-space-md left-space-md right-space-md">
+                                        <span
+                                            class="font-label-technical text-label-technical text-primary uppercase tracking-wider block">Managing
+                                            Director</span>
+                                        <h4 class="font-headline-md text-headline-md text-text-primary font-bold">Mr.
+                                            Parul Arora</h4>
+                                        <p class="font-body-sm text-body-sm text-text-secondary">Osaka Alloys &amp;
+                                            Steels Pvt. Ltd.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Philosophy Statement -->
+                            <div class="lg:col-span-8 flex flex-col gap-space-md">
+                                <div class="inline-flex items-center gap-space-xs">
+                                    <span class="material-symbols-outlined text-primary text-[20px]">gavel</span>
+                                    <span
+                                        class="font-label-technical text-label-technical text-primary uppercase tracking-wider">Our
+                                        Management Philosophy</span>
+                                </div>
+                                <h3
+                                    class="font-headline-xl text-headline-xl text-text-primary font-extrabold leading-tight">
+                                    Leadership Built on Integrity, Precision &amp; Environmental Compliance
+                                </h3>
+                                <blockquote
+                                    class="p-space-lg bg-surface-container/60 rounded-xl shadow-sm text-text-primary font-body-lg text-body-lg italic">
+                                    “Under the leadership of Managing Director <strong
+                                        class="text-primary font-semibold">Mr. Parul Arora</strong>, Osaka Group
+                                    operates on a philosophy of absolute transparency. We believe that effective
+                                    recycling is not just about processing waste—it is about protecting our future.”
+                                </blockquote>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-xs">
+                                    <div class="flex items-start gap-space-sm">
+                                        <span
+                                            class="material-symbols-outlined text-secondary text-[20px] mt-0.5 shrink-0">check_circle</span>
+                                        <p class="font-body-sm text-body-sm text-text-secondary">
+                                            Since our inception, we have prioritized regulatory compliance and workplace
+                                            safety above all else, keeping audit records pristine.
+                                        </p>
+                                    </div>
+                                    <div class="flex items-start gap-space-sm">
+                                        <span
+                                            class="material-symbols-outlined text-secondary text-[20px] mt-0.5 shrink-0">verified_user</span>
+                                        <p class="font-body-sm text-body-sm text-text-secondary">
+                                            Our management guarantees that every step, from collection to final
+                                            smelting, meets rigorous guidelines set by the Pollution Control Committee
+                                            (PCC).
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="pt-space-xs">
+                                    <p class="font-body-sm text-body-sm text-text-secondary">
+                                        We are committed to continuous industrial innovation, ensuring our metallurgical
+                                        operations remain safe, fully sustainable, and strictly compliant with Indian
+                                        environmental jurisprudence.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- SECTION: VISION, MISSION, OBJECTIVES -->
+            <section class="w-full bg-surface py-space-2xl lg:py-space-3xl">
+                <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+                    <div class="text-center max-w-3xl mx-auto mb-space-2xl">
+                        <span
+                            class="font-label-technical text-label-technical text-primary uppercase tracking-widest block mb-space-xs">Corporate
+                            Roadmap</span>
+                        <h2 class="font-headline-xl text-headline-xl text-text-primary font-bold mb-space-xs">Our
+                            Vision, Mission &amp; Strategic Objective</h2>
+                        <p class="font-body-md text-body-md text-text-secondary">
+                            Aligning heavy industrial processing with national zero-pollution standards and closed-loop
+                            circular sustainability.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+                        <!-- Vision -->
+                        <div
+                            class="bg-surface-card p-space-xl rounded-xl shadow-lg relative flex flex-col justify-between">
+                            <div class="mb-space-lg">
+                                <div
+                                    class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+                                    <span class="material-symbols-outlined text-primary text-[28px]">visibility</span>
+                                </div>
+                                <h3 class="font-headline-md text-headline-md text-text-primary font-bold mb-space-sm">
+                                    Our Vision</h3>
+                                <p class="font-body-md text-body-md text-text-secondary leading-relaxed">
+                                    To become India's most trusted recycling leader, driving environmental
+                                    sustainability through technological innovation, ethical waste management, and
+                                    strict adherence to global safety standards.
+                                </p>
+                            </div>
+                            <div
+                                class="pt-space-md text-primary font-label-technical text-label-technical uppercase tracking-wider">
+                                Trust • Ethics • Global Standards
+                            </div>
+                        </div>
+                        <!-- Mission -->
+                        <div
+                            class="bg-surface-card p-space-xl rounded-xl shadow-lg relative flex flex-col justify-between">
+                            <div class="mb-space-lg">
+                                <div
+                                    class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+                                    <span
+                                        class="material-symbols-outlined text-secondary text-[28px]">rocket_launch</span>
+                                </div>
+                                <h3 class="font-headline-md text-headline-md text-text-primary font-bold mb-space-sm">
+                                    Our Mission</h3>
+                                <p class="font-body-md text-body-md text-text-secondary leading-relaxed">
+                                    To provide transparent and safe recycling solutions that guarantee 100% regulatory
+                                    compliance, maximizing resource recovery while protecting our planet and community
+                                    health.
+                                </p>
+                            </div>
+                            <div
+                                class="pt-space-md text-secondary font-label-technical text-label-technical uppercase tracking-wider">
+                                Transparency • Safety • Recovery
+                            </div>
+                        </div>
+                        <!-- Objective -->
+                        <div
+                            class="bg-surface-card p-space-xl rounded-xl shadow-lg relative flex flex-col justify-between">
+                            <div class="mb-space-lg">
+                                <div
+                                    class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+                                    <span
+                                        class="material-symbols-outlined text-primary text-[28px]">change_circle</span>
+                                </div>
+                                <h3 class="font-headline-md text-headline-md text-text-primary font-bold mb-space-sm">
+                                    Our Objective</h3>
+                                <p class="font-body-md text-body-md text-text-secondary leading-relaxed">
+                                    To support the Circular Economy by diverting hazardous waste from landfills and
+                                    converting it into high-quality, pure raw materials for Indian manufacturing and
+                                    heavy industries.
+                                </p>
+                            </div>
+                            <div
+                                class="pt-space-md text-primary font-label-technical text-label-technical uppercase tracking-wider">
+                                Circular Economy • High Purity Ingot
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- SECTION: WHY CHOOSE OSAKA (VALUE PILLARS) -->
+            <section class="w-full bg-surface-canvas py-space-2xl lg:py-space-3xl">
+                <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-2xl gap-space-md">
+                        <div>
+                            <span
+                                class="font-label-technical text-label-technical text-primary uppercase tracking-widest block mb-space-xs">Operational
+                                Superiority</span>
+                            <h2 class="font-headline-xl text-headline-xl text-text-primary font-bold">Why Choose Osaka
+                            </h2>
+                        </div>
+                        <p class="font-body-md text-body-md text-text-secondary max-w-md">
+                            Committed to stringent compliance, hazard containment, and verifiably sustainable industrial
+                            recycling practices.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+                        <!-- Pillar 1 -->
+                        <div class="p-space-xl rounded-xl bg-surface-card shadow-lg flex items-start gap-space-md">
+                            <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-primary text-[28px]">policy</span>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-space-xs mb-space-xs">
+                                    <h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">Authorized
+                                        &amp; Compliance</h3>
+                                    <span
+                                        class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-primary-container/20 text-primary">OFFICIAL</span>
+                                </div>
+                                <p class="font-body-md text-body-md text-text-secondary">
+                                    Fully licensed by the Pollution Control Committee (PCC), ensuring your enterprise
+                                    satisfies all legal EPR (Extended Producer Responsibility) liabilities without
+                                    ambiguity.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Pillar 2 -->
+                        <div class="p-space-xl rounded-xl bg-surface-card shadow-lg flex items-start gap-space-md">
+                            <div class="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-secondary text-[28px]">security</span>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-space-xs mb-space-xs">
+                                    <h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">Safe &amp;
+                                        Secure Handling</h3>
+                                    <span
+                                        class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-surface-container-high text-secondary">HAZMAT
+                                        CERTIFIED</span>
+                                </div>
+                                <p class="font-body-md text-body-md text-text-secondary">
+                                    Zero-leakage logistics and proprietary containerized storage protocols to transport
+                                    and process volatile battery materials safely without danger to personnel or nature.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Pillar 3 -->
+                        <div class="p-space-xl rounded-xl bg-surface-card shadow-lg flex items-start gap-space-md">
+                            <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-primary text-[28px]">compost</span>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-space-xs mb-space-xs">
+                                    <h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">
+                                        Environmentally Responsible</h3>
+                                    <span
+                                        class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-primary-container/20 text-primary">ZERO
+                                        LANDFILL</span>
+                                </div>
+                                <p class="font-body-md text-body-md text-text-secondary">
+                                    Operating under relentless ‘Zero Waste to Landfill’ strictures to rigorously
+                                    safeguard India’s subterranean water aquifers and agricultural soil systems.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Pillar 4 -->
+                        <div class="p-space-xl rounded-xl bg-surface-card shadow-lg flex items-start gap-space-md">
+                            <div class="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-secondary text-[28px]">recycling</span>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-space-xs mb-space-xs">
+                                    <h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">
+                                        Sustainable Operations</h3>
+                                    <span
+                                        class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-surface-container-high text-secondary">CIRCULAR
+                                        METALS</span>
+                                </div>
+                                <p class="font-body-md text-body-md text-text-secondary">
+                                    Refining contaminated lead and hazardous scrap into high-purity ingots and alloy raw
+                                    materials, creating an endless, closed-circuit industrial loop.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- SECTION: ABOUT US & INDUSTRIAL LEGACY -->
+            <section class="w-full bg-surface py-space-2xl lg:py-space-3xl">
+                <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+                        <!-- Content -->
+                        <div class="lg:col-span-7 flex flex-col gap-space-md">
+                            <span
+                                class="font-label-technical text-label-technical text-primary uppercase tracking-widest">Enterprise
+                                Heritage</span>
+                            <h2 class="font-headline-xl text-headline-xl text-text-primary font-bold">A Legacy of
+                                Responsible Recycling</h2>
+                            <div
+                                class="font-body-lg text-body-lg text-text-secondary flex flex-col gap-space-sm leading-relaxed">
+                                <p>
+                                    Osaka Alloys &amp; Steels Pvt. Ltd. is more than just a recycling facility; we are a
+                                    dedicated compliance shield for Indian industries. As a fully authorized partner for
+                                    Lead-Acid, E-Waste, and Li-Ion battery recycling, we ensure your business meets its
+                                    environmental targets with zero legal liability.
+                                </p>
+                                <p class="font-body-md text-body-md text-text-muted">
+                                    Driven by cutting-edge metallurgy and led by certified industry veterans, we turn
+                                    hazardous waste into valuable resources, ensuring a cleaner planet and a circular
+                                    economy.
+                                </p>
+                            </div>
+                            <!-- Operational Units Badge Matrix -->
+                            <div class="pt-space-md">
+                                <h4
+                                    class="font-label-technical text-label-technical text-text-primary uppercase tracking-wider mb-space-sm">
+                                    Our Primary Operational Divisions:</h4>
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+                                    <div class="p-space-sm rounded-lg bg-surface-card">
+                                        <div class="text-primary font-label-md text-label-md font-bold">Osaka Unit I
+                                        </div>
+                                        <div class="text-text-muted font-body-sm text-body-sm">Lead Smelting &amp;
+                                            Refining</div>
+                                    </div>
+                                    <div class="p-space-sm rounded-lg bg-surface-card">
+                                        <div class="text-primary font-label-md text-label-md font-bold">Osaka Unit II
+                                        </div>
+                                        <div class="text-text-muted font-body-sm text-body-sm">Lithium Pyrometallurgy
+                                        </div>
+                                    </div>
+                                    <div class="p-space-sm rounded-lg bg-surface-card">
+                                        <div class="text-secondary font-label-md text-label-md font-bold">KNA Metal
+                                        </div>
+                                        <div class="text-text-muted font-body-sm text-body-sm">Non-Ferrous Recovery
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pt-space-md">
+                                <a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-text-primary font-label-lg text-label-lg transition-colors shadow-sm"
+                                    href="#contact-portal">
+                                    <span>Know More About Us</span>
+                                    <span class="material-symbols-outlined text-[18px]">read_more</span>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Visual Ingot Stacks -->
+                        <div class="lg:col-span-5">
+                            <div class="relative rounded-2xl overflow-hidden shadow-2xl bg-surface-container">
+                                <div class="bg-cover bg-center w-full h-[460px]"
+                                    data-alt="Monolithic organized stacks of refined pure lead ingots and metallurgical blocks inside modern industrial warehouse with subtle rim lighting and technical precision"
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCWLRfN4ZUQICYN88o2C6SN6wF00NGTwuCJ2hAHRzloYEvM8U5-j1dgdFR1rI60rBNWVkauWJVUvq9EuZI35sCzdbxhX4pXU8uih5spgjKpwTNmL92pgRFqEp7BwtrfqQI7jM4tLUkDhB3liFah3KiyO_vzBbikF362pKP7KenJs7E32mLqLPALYeQpcxl2icrbtWnfSCcsPMGffABcbUii6H7197JnoI6vSHzXIfM')">
+                                </div>
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-surface-canvas via-transparent to-transparent">
+                                </div>
+                                <div
+                                    class="absolute bottom-space-lg left-space-lg right-space-lg p-space-md rounded-xl bg-surface-canvas/90 backdrop-blur-md">
+                                    <div class="flex items-center justify-between">
+                                        <div>
+                                            <div class="font-headline-sm text-headline-sm text-text-primary font-bold">
+                                                Pure Ingot Production</div>
+                                            <div
+                                                class="font-label-technical text-label-technical text-primary uppercase">
+                                                99.98% Smelted Purity</div>
+                                        </div>
+                                        <span
+                                            class="material-symbols-outlined text-primary text-[32px]">format_image_left</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- SECTION: HIGH-CONVERSION CTA & CONTACT PORTAL -->
+            <section class="w-full bg-surface-canvas py-space-2xl lg:py-space-3xl relative overflow-hidden"
+                id="contact-portal">
+                <div
+                    class="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent">
+                </div>
+                <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin relative z-10">
+                    <div class="rounded-2xl bg-surface-card p-space-xl lg:p-space-2xl shadow-2xl">
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-center">
+                            <div class="lg:col-span-7 flex flex-col gap-space-md">
+                                <div
+                                    class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded bg-primary-container/20 text-primary w-fit">
+                                    <span class="material-symbols-outlined text-[16px]">verified</span>
+                                    <span class="font-label-technical text-label-technical uppercase">PCC Authorized
+                                        Legal Compliance Partner</span>
+                                </div>
+                                <h2
+                                    class="font-headline-xl text-headline-xl text-text-primary font-extrabold tracking-tight">
+                                    Ready to Partner for a Greener Future?
+                                </h2>
+                                <p class="font-body-lg text-body-lg text-text-secondary leading-relaxed">
+                                    Join hands with Osaka Group for full statutory compliance and efficient,
+                                    zero-leakage industrial waste management. Instant issuance of disposal certificates
+                                    and comprehensive Form-4 paperwork.
+                                </p>
+                                <div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+                                    <a class="inline-flex items-center gap-space-xs px-space-xl py-space-sm rounded-lg bg-primary-container text-on-primary-container font-bold hover:bg-primary transition-all shadow-md"
+                                        href="tel:8082345006">
+                                        <span class="material-symbols-outlined text-[20px]">call</span>
+                                        <span class="font-label-lg text-label-lg">+91 8082345006</span>
+                                    </a>
+                                    <a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-text-primary font-label-lg text-label-lg transition-colors"
+                                        href="mailto:info@osakagroup.in">
+                                        <span class="material-symbols-outlined text-[20px]">mail</span>
+                                        <span>Get in Touch</span>
+                                    </a>
+                                </div>
+                                <!-- Verified Badges -->
+                                <div
+                                    class="flex flex-wrap items-center gap-space-md pt-space-md text-text-muted font-label-technical text-label-technical">
+                                    <span class="flex items-center gap-1.5"><span
+                                            class="w-1.5 h-1.5 rounded-full bg-primary"></span>GST:
+                                        01AAACO7097G1ZJ</span>
+                                    <span class="flex items-center gap-1.5"><span
+                                            class="w-1.5 h-1.5 rounded-full bg-primary"></span>UDYAM:
+                                        UDYAM-JK-19-0010</span>
+                                    <span class="text-compliance-gold flex items-center gap-1.5"><span
+                                            class="w-1.5 h-1.5 rounded-full bg-compliance-gold"></span>IGC Samba
+                                        Industrial Zone</span>
+                                </div>
+                            </div>
+                            <!-- Direct Form Card -->
+                            <div class="lg:col-span-5 bg-surface-container p-space-lg rounded-xl shadow-lg">
+                                <h3 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-space-xs">
+                                    Enterprise Inquiry</h3>
+                                <p class="font-body-sm text-body-sm text-text-secondary mb-space-md">Connect directly
+                                    with our metallurgical compliance officers.</p>
+                                <form class="flex flex-col gap-space-sm"
+                                    onsubmit="event.preventDefault(); alert('Inquiry received. An Osaka compliance manager will contact you within 2 business hours.');">
+                                    <div>
+                                        <label
+                                            class="block font-label-technical text-label-technical text-text-secondary uppercase mb-1">Company
+                                            / Organization Name</label>
+                                        <input
+                                            class="w-full px-space-sm py-2 rounded bg-surface-canvas text-text-primary font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-high transition-colors"
+                                            placeholder="e.g. Acme Industrial Ltd." required="" type="text" />
+                                    </div>
+                                    <div>
+                                        <label
+                                            class="block font-label-technical text-label-technical text-text-secondary uppercase mb-1">Official
+                                            Contact Phone</label>
+                                        <input
+                                            class="w-full px-space-sm py-2 rounded bg-surface-canvas text-text-primary font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-high transition-colors"
+                                            placeholder="+91 98765 43210" required="" type="tel" />
+                                    </div>
+                                    <div>
+                                        <label
+                                            class="block font-label-technical text-label-technical text-text-secondary uppercase mb-1">Waste
+                                            Stream Category</label>
+                                        <select
+                                            class="w-full px-space-sm py-2 rounded bg-surface-canvas text-text-primary font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-high transition-colors">
+                                            <option>Lead-Acid Scrap Smelting</option>
+                                            <option>Lithium-Ion / EV Battery Recycling</option>
+                                            <option>Corporate Electronic &amp; E-Waste Destruction</option>
+                                            <option>Non-Ferrous Metallurgical By-products</option>
+                                        </select>
+                                    </div>
+                                    <div class="pt-space-xs">
+                                        <button
+                                            class="w-full py-space-sm rounded-lg bg-primary-container hover:bg-primary text-on-primary-container font-bold font-label-lg text-label-lg transition-all shadow-md"
+                                            type="submit">
+                                            Request Immediate Authorization Call
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        </div>
+    </main>
+    <footer class="w-full bg-surface-container-lowest text-on-surface-variant shadow-[0_-1px_12px_rgba(0,0,0,0.5)]">
+        <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin pt-space-2xl pb-space-xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-xl pb-space-2xl">
+                <div class="lg:col-span-4 flex flex-col gap-space-md">
+                    <div class="flex items-center gap-space-md"><img alt="Osaka Group Brand Logo"
+                            class="h-8 w-auto object-contain"
+                            src="https://lh3.googleusercontent.com/aida/ALJJyrDtOOK9T6zMppGMZOOTLSjeU9oc6UvT2mEw5purD3_3DB3tKIl_3f6jmHjzvXbFaZhbij1-n_aE_pz1zA2R4mNy3Ct-Lc0iRaGdV_0-fT8gXob8yeY9syB51u_BdHeo0yHQvH9ZP_4aEjLzUgzEJe_tx4g6NbKy1HniXjYXXstBD87CxtmI49YnFtw_F16x3s6_tXIomELbUTXCxcLEZnFyQ-_GabvhpSUWikgV6XA" /><span
+                            class="font-headline-sm text-headline-sm text-on-surface font-bold">OSAKA GROUP</span></div>
+                    <p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">Authorized Recycler committed
+                        to zero-waste circular economy, 100% PCC compliance and sustainable industrial recovery.</p>
+                    <div class="flex flex-wrap gap-space-xs"><span
+                            class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container-high text-primary font-label-technical text-label-technical"><span
+                                class="w-1.5 h-1.5 rounded-full bg-primary"></span>PCC AUTHORIZED</span><span
+                            class="inline-flex items-center px-space-sm py-space-xs rounded bg-surface-container-high text-on-surface font-label-technical text-label-technical">FORM-4
+                            CERTIFIED</span><span
+                            class="inline-flex items-center px-space-sm py-space-xs rounded bg-surface-container-high text-on-surface font-label-technical text-label-technical">ISO
+                            9001:2015</span></div>
+                </div>
+                <div class="lg:col-span-3 flex flex-col gap-space-sm">
+                    <h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Operational Units</h4>
+                    <div class="flex flex-col gap-space-xs font-body-sm text-body-sm">
+                        <p class="text-on-surface font-semibold">Osaka Alloys &amp; Steels Pvt. Ltd.</p>
+                        <p class="text-text-muted">Unit I: Lead Smelting &amp; Refining</p>
+                        <p class="text-text-muted">Unit II: Li-ion Battery Pyrometallurgy</p>
+                        <p class="text-on-surface font-semibold pt-space-xs">KNA Metal</p>
+                        <p class="text-text-muted">Non-Ferrous E-Waste Ingot Recovery</p><span
+                            class="font-label-technical text-label-technical text-secondary pt-space-xs uppercase tracking-wider">Serving
+                            Industries Nationwide</span>
+                    </div>
+                </div>
+                <div class="lg:col-span-2 flex flex-col gap-space-sm">
+                    <h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Quick Links</h4>
+                    <nav class="flex flex-col gap-space-xs" data-active-classes="text-primary font-bold"><a
+                            aria-current="page" class="transition-colors text-primary font-bold" data-path="home"
+                            href="#">Home</a><a
+                            class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                            data-path="about-us" href="#">About Us</a><a
+                            class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                            data-path="products" href="#">Our Products</a><a
+                            class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                            data-path="lead-battery-recycling" href="#">Lead Battery</a><a
+                            class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                            data-path="e-waste-recycling" href="#">E-Waste</a><a
+                            class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                            data-path="lithium-battery-recycling" href="#">Li-ion Battery</a><a
+                            class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                            data-path="contact" href="#">Contact Us</a><a
+                            class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                            data-path="privacy-policy" href="#">Privacy Policy</a></nav>
+                </div>
+                <div class="lg:col-span-3 flex flex-col gap-space-sm">
+                    <h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Official Contact</h4>
+                    <div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+                        <div class="flex items-start gap-space-xs"><span
+                                class="material-symbols-outlined text-primary text-[18px] mt-0.5">location_on</span><span>Phase
+                                II, IGC Samba, J&amp;K, India 184121</span></div>
+                        <div class="flex items-center gap-space-xs"><span
+                                class="material-symbols-outlined text-primary text-[18px]">call</span><a
+                                class="hover:text-primary transition-colors" href="tel:+918082345006">+91 8082345006</a>
+                        </div>
+                        <div class="flex items-start gap-space-xs"><span
+                                class="material-symbols-outlined text-primary text-[18px] mt-0.5">mail</span>
+                            <div class="flex flex-col"><a class="hover:text-primary transition-colors"
+                                    href="mailto:info@osakagroup.in">info@osakagroup.in</a><a
+                                    class="hover:text-primary transition-colors"
+                                    href="mailto:recycle@osakagroup.in">recycle@osakagroup.in</a><a
+                                    class="hover:text-primary transition-colors"
+                                    href="mailto:purchase@osakagroup.in">purchase@osakagroup.in</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md bg-surface-container/40 p-space-md rounded-xl">
+                <div
+                    class="flex flex-wrap items-center gap-space-md font-label-technical text-label-technical text-on-surface-variant">
+                    <span class="text-primary font-bold">REGULATORY COMPLIANCE</span><span>GST:
+                        01AAACO7097G1ZJ</span><span>UDYAM: UDYAM-JK-19-0010</span><span
+                        class="text-compliance-gold">SPCB / PCC AUTHORIZED RECYCLER</span></div>
+                <p class="font-body-sm text-body-sm text-text-muted text-center md:text-right">Copyright © 2026 Osaka
+                    Group | Authorized Recycler. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="water-scroll.js"></script>
+</body>
+
+</html>
